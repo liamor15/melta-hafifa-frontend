@@ -1,5 +1,5 @@
 import { createBrowserRouter } from "react-router";
-import { AppLayout } from "./components/AppLayout";
+import { AppLayout } from "./AppLayout";
 import { Home } from "./pages/Home";
 import { Employees } from "./pages/Employees";
 import { Products } from "./pages/Products";
@@ -19,12 +19,12 @@ export const router = createBrowserRouter([
       },
       {
         path: "/sales",
-        element: <Sales />
-      }, 
+        element: <Sales />,
+      },
       {
         path: "/products",
-        element: <Products />
-      }
+        element: <Products />,
+      },
     ],
   },
 ]);
