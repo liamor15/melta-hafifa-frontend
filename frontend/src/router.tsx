@@ -4,13 +4,17 @@ import { Home } from "./pages/Home";
 import { Employees } from "./pages/Employees";
 import { Products } from "./pages/Products";
 import { Sales } from "./pages/Sales";
+import { Login } from "./pages/Login";
+import { Signup } from "./pages/Signup";
 
 export const router = createBrowserRouter([
+  { path: "/", element: <Login /> },
+  { path: "/signup", element: <Signup /> },
   {
     element: <AppLayout />,
     children: [
       {
-        path: "/",
+        path: "/home",
         element: <Home />,
       },
       {
