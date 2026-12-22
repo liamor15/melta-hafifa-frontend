@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router";
 
-export const Signup = () => {
+export const SignupPage = () => {
     const navigate = useNavigate();
   return (
     <>

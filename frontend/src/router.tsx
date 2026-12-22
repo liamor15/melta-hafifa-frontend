@@ -1,35 +1,35 @@
 import { createBrowserRouter } from "react-router";
 import { AppLayout } from "./AppLayout";
-import { Home } from "./pages/Home";
-import { Employees } from "./pages/Employees";
-import { Products } from "./pages/Products";
-import { Sales } from "./pages/Sales";
-import { Login } from "./pages/Login";
-import { Signup } from "./pages/Signup";
+import { HomePage } from "./pages/Home";
+import { EmployeesPage } from "./pages/Employees";
+import { ProductsPage } from "./pages/Products";
+import { SalesPage } from "./pages/Sales";
+import { LoginPage } from "./pages/Login";
+import { SignupPage } from "./pages/Signup";
 import { WelcomePage } from "./pages/Welcome";
 
 export const router = createBrowserRouter([
   {path: "/", element: <WelcomePage />},
-  { path: "/login", element: <Login /> },
-  { path: "/signup", element: <Signup /> },
+  { path: "/login", element: <LoginPage/> },
+  { path: "/signup", element: <SignupPage /> },
   {
     element: <AppLayout />,
     children: [
       {
         path: "/home",
-        element: <Home />,
+        element: <HomePage />,
       },
       {
         path: "/employees",
-        element: <Employees />,
+        element: <EmployeesPage />,
       },
       {
         path: "/sales",
-        element: <Sales />,
+        element: <SalesPage />,
       },
       {
         path: "/products",
-        element: <Products />,
+        element: <ProductsPage />,
       },
     ],
   },
