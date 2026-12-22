@@ -1,12 +1,13 @@
-import { NavLink } from "react-router";
+import { Link } from "wouter";
 
 export const Navbar = () => {
   return (
     <nav style={{  display: "flex", justifyContent: "space-between"}}>
-      <NavLink to={"/"}>Home</NavLink>
-      <NavLink to={'/employees'}>Employees</NavLink>
-      <NavLink to={'/sales'}>sales</NavLink>
-      <NavLink to={'/products'}>products</NavLink>
+      <Link to={"/home"}>Home</Link>
+      <Link to={'/employees'}>Employees</Link>
+      <Link to={'/sales'}>sales</Link>
+      <Link to={'/products'}>products</Link>
+      <Link to={'/userinfo'}>user info</Link>
     </nav>
   );
 };

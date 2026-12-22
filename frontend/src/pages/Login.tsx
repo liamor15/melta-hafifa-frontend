@@ -1,7 +1,7 @@
-import { useNavigate } from "react-router";
+import { useLocation } from "wouter";
 
 export const LoginPage = () => {
-  const navigate = useNavigate();
+  const [, navigate] = useLocation();
   return (
     <>
       <h1> Login page </h1>
