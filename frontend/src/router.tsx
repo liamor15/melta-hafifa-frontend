@@ -6,9 +6,11 @@ import { Products } from "./pages/Products";
 import { Sales } from "./pages/Sales";
 import { Login } from "./pages/Login";
 import { Signup } from "./pages/Signup";
+import { WelcomePage } from "./pages/Welcome";
 
 export const router = createBrowserRouter([
-  { path: "/", element: <Login /> },
+  {path: "/", element: <WelcomePage />},
+  { path: "/login", element: <Login /> },
   { path: "/signup", element: <Signup /> },
   {
     element: <AppLayout />,
