@@ -1,3 +1,4 @@
+import { Button } from "@mui/material";
 import { useLocation } from "wouter";
 
 export const WelcomePage = () => {
@@ -6,8 +7,8 @@ export const WelcomePage = () => {
   return (
     <>
     <h1>Welcome to the app</h1>
-      <button onClick={() => navigate("/signup")}> Signup </button>
-      <button onClick={() => navigate("/login")}> Login </button>
+      <Button onClick={() => navigate("/signup")}> Signup </Button>
+      <Button onClick={() => navigate("/login")}> Login </Button>
     </>
   );
 };
