@@ -1,0 +1,52 @@
+{
+    "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
+    "files": {
+        "ignoreUnknown": false,
+        "includes": ["**", "!**/.claude/settings.local.json", "!**/public/pdf.worker.js"]
+    },
+    "formatter": {
+        "enabled": true,
+        "indentStyle": "space",
+        "indentWidth": 4,
+        "lineWidth": 150
+    },
+    "linter": {
+        "enabled": true,
+        "rules": {
+            "preset": "recommended",
+            "complexity": {
+                "noStaticOnlyClass": "off",
+                "noImportantStyles": "off"
+            },
+            "style": {
+                "useImportType": "off",
+                "noNonNullAssertion": "off"
+            },
+            "suspicious": {
+                "noThenProperty": "off"
+            },
+            "nursery": {}
+        }
+    },
+    "javascript": {
+        "formatter": {
+            "quoteStyle": "single"
+        },
+        "parser": {
+            "unsafeParameterDecoratorsEnabled": true
+        }
+    },
+    "assist": {
+        "enabled": true,
+        "actions": {
+            "source": {
+                "organizeImports": "on"
+            }
+        }
+    },
+    "vcs": {
+        "enabled": true,
+        "clientKind": "git",
+        "useIgnoreFile": true
+    }
+}
