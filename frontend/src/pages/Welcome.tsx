@@ -6,7 +6,7 @@ export const WelcomePage = () => {
 
   return (
     <>
-    <h1>Welcome to the app</h1>
+    <h1>Welcome to the store app</h1>
       <Button onClick={() => navigate("/signup")}> Signup </Button>
       <Button onClick={() => navigate("/login")}> Login </Button>
     </>
