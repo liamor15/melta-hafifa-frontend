@@ -1,9 +1,0 @@
-import { connection } from 'mongoose';
-export const transaction = async (func) => {
-    let ret;
-    await connection.transaction(async (session) => {
-        ret = await func(session);
-    });
-    return ret;
-};
-//# sourceMappingURL=mongoose.js.map
