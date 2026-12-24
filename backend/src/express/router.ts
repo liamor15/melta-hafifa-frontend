@@ -1,9 +1,11 @@
 import { Router } from 'express';
 import { usersRouter } from "./users/router.js";
+import { productsRouter } from './products/router.js';
 
 export const appRouter = Router();
 
 appRouter.use('/api/users', usersRouter);
+appRouter.use("/api/products", productsRouter)
 
 
 appRouter.use(['/isAlive', '/isalive', '/health'], (_req, res) => {
